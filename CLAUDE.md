@@ -14,6 +14,6 @@ Novela a cuatro manos de Christian Rey Mora López y su papá. Proyecto de traba
 - Elías narra los capítulos impares; Aión, los pares; el 16 es de los dos. Respetar la voz de cada autor: corregir errores, no reescribir el estilo.
 - No borrar nada: lo antiguo va a `Cohorte 7/versiones/`.
 - Si cambia el avance, actualizar la tabla del plan **y** el README (estado y contador de capítulos).
-- Repositorio privado. Los commits y el push van solo a nombre de Christian Mora, sin línea de coautoría. Papá trabaja en OneDrive y no usa GitHub.
+- Repositorio público desde el 18 dic 2026 (decisión del autor, para compartirlo con papá): no subir datos personales ni plicas. Los commits y el push van solo a nombre de Christian Mora, sin línea de coautoría. Papá trabaja en OneDrive y no usa GitHub.
 - Para revisar un capítulo nuevo, usar la skill `relevo`.
 - Ortografía de la RAE (2010), variante de Colombia.

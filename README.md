@@ -6,7 +6,7 @@
 
 ***¿Y si aquello que tememos de la inteligencia artificial ya pasó?***
 
-<sub>Novela a cuatro manos · Ciencia ficción especulativa · Español de Colombia · Repositorio privado</sub>
+<sub>Novela a cuatro manos · Ciencia ficción especulativa · Español de Colombia · Repositorio público</sub>
 
 <br>
 
