@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Días del mañana pasado — una novela a dos voces">
+  <defs>
+    <!-- Elías: cálido · Aión: frío -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e140c"/>
+      <stop offset="0.5" stop-color="#111214"/>
+      <stop offset="1" stop-color="#0a1418"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.18" cy="0.55" r="0.45">
+      <stop offset="0" stop-color="#e0953a" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#e0953a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cold" cx="0.82" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#3fc1c9" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#3fc1c9" stop-opacity="0"/>
+    </radialGradient>
+    <!-- la cría: celdas hexagonales -->
+    <pattern id="hex" width="42" height="72.75" patternUnits="userSpaceOnUse" patternTransform="scale(0.8)">
+      <path d="M21 0 L42 12.12 L42 36.37 L21 48.5 L0 36.37 L0 12.12 Z M21 48.5 L21 72.75" fill="none" stroke="#3fc1c9" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="hexmask"><rect width="1200" height="380" fill="url(#fade)"/></mask>
+  </defs>
+
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#hex)" mask="url(#hexmask)"/>
+  <rect width="1200" height="380" fill="url(#warm)"/>
+  <rect width="1200" height="380" fill="url(#cold)"/>
+
+  <!-- marco partido en dos voces -->
+  <path d="M600 28 H28 V352 H600" fill="none" stroke="#e0953a" stroke-opacity="0.5"/>
+  <path d="M600 28 H1172 V352 H600" fill="none" stroke="#3fc1c9" stroke-opacity="0.5"/>
+
+  <!-- ojo del observador -->
+  <g transform="translate(600 88)">
+    <path d="M-46 0 Q 0 -30 46 0 Q 0 30 -46 0 Z" fill="none" stroke="#f1e6d2" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle r="11" fill="none" stroke="#3fc1c9" stroke-width="1.5"/>
+    <circle r="4" fill="#3fc1c9"/>
+  </g>
+
+  <text x="600" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" letter-spacing="8" fill="#f1e6d2">DÍAS DEL MAÑANA PASADO</text>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic">
+    <text x="420" y="246" text-anchor="middle" fill="#e0953a">Elías detecta la repetición</text>
+    <text x="780" y="246" text-anchor="middle" fill="#3fc1c9">Aión administra la cría</text>
+  </g>
+  <line x1="600" y1="226" x2="600" y2="258" stroke="#f1e6d2" stroke-opacity="0.35"/>
+
+  <text x="600" y="300" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="5" fill="#f1e6d2" fill-opacity="0.7">UNA NOVELA A DOS VOCES · PAPÁ E HIJO · COLOMBIA</text>
+  <text x="600" y="330" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" letter-spacing="3" fill="#3fc1c9" fill-opacity="0.55">REGISTRO · COHORTE 7 · OBSERVACIÓN EN CURSO</text>
+</svg>
